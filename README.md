@@ -12,7 +12,11 @@ Retail banks lose high-balance customers silently before relationship managers c
 4. Exposes a **Read-Only AI SQL Analyst** web app with strict DML/DDL guardrails and automatic SQL error recovery.
 
 ## Visual Summary
-![Bank Churn EDA Summary](assets/churn_eda_summary.png)
+[assets/churn_eda_summary.png]
+
+## Live AI SQL Analyst App
+[assets/streamlit_app.png]
+
 
 ## Architecture & Guardrails
 - **Data Pipeline (`01_bank_churn_eda.py`):** Pandas + NumPy cleaning, feature engineering, rule-based risk tiering, Seaborn/Matplotlib 3-panel chart export, and SQLite export to `bank_churn.db` (`customer_churn_scored`).
