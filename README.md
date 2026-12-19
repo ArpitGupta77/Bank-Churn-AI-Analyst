@@ -2,7 +2,7 @@
 
 An end-to-end retail banking churn analytics project combining **Python (Pandas, NumPy, Matplotlib, Seaborn)**, **SQLite**, and a **Streamlit Read-Only AI SQL Analyst Agent (Gemini 3.5 Flash-Lite)** so non-technical stakeholders can query customer retention metrics in plain English.
 
-> **Live App:** _[Add your Streamlit Community Cloud URL after deployment]_
+> **Live App:** https://bank-churn-ai-analyst-dxxpqmrhgz3h6qqgy8i5tg.streamlit.app/
 
 ## Business Problem
 Retail banks lose high-balance customers silently before relationship managers can intervene. Instead of building a black-box model that business teams cannot audit, this project:
@@ -33,6 +33,7 @@ Bank-Churn-AI-Analyst/
 ├── bank_churn.db                 # Generated SQLite database (after running EDA script)
 ├── assets/
 │   └── churn_eda_summary.png     # 3-panel EDA visual
+    └── assets/streamlit_app.png  # App Screenshot
 └── data/
     └── Churn_Modelling.csv       # Raw Kaggle dataset (download separately)
 ```
